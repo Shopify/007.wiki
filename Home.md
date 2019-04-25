@@ -1,1 +1,1 @@
-Welcome to the 007 wiki! Hello from HackerOne!
+Welcome to the 007 wiki!
